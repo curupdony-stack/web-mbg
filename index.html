@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Untuk Kamu ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to right, pink, purple);
+            text-align: center;
+            font-family: Arial;
+            padding-top: 100px;
+            color: white;
+        }
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 15px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Hai Kamu ❤️</h1>
+<p id="pesan">Klik tombol ini ya...</p>
+
+<button onclick="jalan()">Klik Aku 💖</button>
+
+<audio id="lagu">
+  <source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function jalan() {
+    document.getElementById("pesan").innerText =
+    "My Love 💖 kamu itu segalanya buat aku 🥺";
+    document.getElementById("lagu").play();
+}
+</script>
+
+</body>
+</html>
